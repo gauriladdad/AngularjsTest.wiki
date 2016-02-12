@@ -1,0 +1,66 @@
+Welcome to the AngularjsTest wiki!
+
+After exploring AngularJS a while back, this is my first attempt at automation. 
+
+## Unit tests 
+
+I have used **Karma** for the purpose of running unit tests. Karma is a JavaScript test runner that works by launching 
+different browsers and running tests against each of them. I have configured it to run the tests on Chrome browser. I 
+also tried running tests against the popular PhantomJS browser for testing and it works well.
+
+* To _only run unit tests_ please type in command prompt - `karma start test/karma-conf.js --single-run`
+
+*  autowatch in karma-conf needs to be true for tests to execute with above command. It will execute the unit tests again 
+whenever the JavaScript files or unit test specs change. (similarly configured with grunt)
+
+* **karma-jenkins-reporter** - This npm plugin is a reporter for the JUnit XML format readable for Jenkins.
+The result of same can be located under - test\reports\test-client-report-<followed by current timestamp>
+
+***
+
+## Automation tests
+
+For end to end testing of the application, it being Angular, I have used **Protractor**. Protractor allows you to run tests against your application running in a real browser, interacting with it as a user would. It is bundled with a webdriver manager, which starts a selenium server and output a bunch of info logs.
+
+* I have installed selenium and protractor globally. (Selenium standalone webdriver - This is what will automate the browser to run your tests.)
+
+* To only run protractor tests independantly, run following commands separately in 3 command prompts
+`npm start`
+`webdriver-manager start`
+`protractor test/protractor-conf.js`
+The test run time and results can be located under - test\reports\guitest-xmloutput-<followed by current timestamp>
+
+* **grunt-protractor-coverage** - This plugin is used to generate the coverage of code by Protractor.
+
+***
+
+## Grunt
+
+I have configured Grunt to run all the tests in one single go. Grunt is a task runner that simplifies the automation of repetitive tasks. Simply run `grunt test` in the command prompt runs unit test suite followed by automation test suite. The same has been configured to run via npm (specified in package.json).
+
+***
+
+## Jenkins CI 
+
+This project is also configured on Jenkins CI. As it's a github project, it's easy to connect it to Jenkins.
+The tricky part is connecting and making it work with Node and grunt. Once configured correctly, it works well.
+
+The following configuration has been done in Jenkins - 
+
+1. Create a freestyle project. 
+2. Specify github URL by clicking the checkbox - GitHub project
+3. Under '_Source Code Management_' 
+* please select Git and specify your github credentials.
+* '_Branches to build_' field to deafult '_*/master_'
+4. Under '_Build Triggers_' - select checkbox 'Build when a change is pushed to GitHub__'
+5. Under '_Build Environment_' - '_Provide Node & npm bin/ folder to PATH_' - select local node js setup.
+6. Since I am running Jenkins server on windows - under 'Build' create 2 windows batch prompt command
+* `npm install`
+* `npm test`
+7. As part of **Jenkins pipeline**, two post build actions have been added 
+* _Publish Junit test result report_ : Test report XMLs has been set to point to 'test/reports/*.xml'. Through this the code coverage report has been linked with application. The screen shots of same can be seen at: 
+[Junit test result report page 1](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/test_result_page_1.png)
+[Junit test result report page 2](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/test_result_page_2.png)
+
+* _Publish HTML reports_ : HTML directory to archive has been set to point to 'coverage/Chrome 48.0.2564 (Windows 10 0.0.0)/'. The automation code coverage report has been displayed through this. A screen shot of same can be seen at:
+[Automation code coverage report](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/Automation_code_coverage_report.png)	
