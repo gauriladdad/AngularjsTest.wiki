@@ -1,6 +1,6 @@
 Welcome to the AngularjsTest wiki!
 
-After exploring AngularJS a while back, this is my first attempt at automation. 
+After exploring AngularJS a while back, this is my first attempt at automation, configuration for generation of code coverage report and integration with Jenkins CI. 
 
 ## Unit tests 
 
