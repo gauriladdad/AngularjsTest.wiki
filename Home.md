@@ -49,17 +49,17 @@ The following configuration has been done in Jenkins -
 1. Create a freestyle project. 
 2. Specify github URL by clicking the checkbox - GitHub project
 3. Under '_Source Code Management_' 
-* please select Git and specify your github credentials.
-* '_Branches to build_' field to deafult '_*/master_'
+> * please select Git and specify your github credentials.
+> * '_Branches to build_' field to deafult '_*/master_'
 4. Under '_Build Triggers_' - select checkbox 'Build when a change is pushed to GitHub__'
 5. Under '_Build Environment_' - '_Provide Node & npm bin/ folder to PATH_' - select local node js setup.
 6. Since I am running Jenkins server on windows - under 'Build' create 2 windows batch prompt command
-* `npm install`
-* `npm test`
+> * `npm install`
+> * `npm test`
 7. As part of **Jenkins pipeline**, two post build actions have been added 
-* _Publish Junit test result report_ : Test report XMLs has been set to point to 'test/reports/*.xml'. Through this the code coverage report has been linked with application. The screen shots of same can be seen at: 
+>* _Publish Junit test result report_ : Test report XMLs has been set to point to 'test/reports/*.xml'. Through this the code coverage report has been linked with application. The screen shots of same can be seen at: 
 [Junit test result report page 1](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/test_result_page_1.png)
 [Junit test result report page 2](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/test_result_page_2.png)
 
-* _Publish HTML reports_ : HTML directory to archive has been set to point to 'coverage/Chrome 48.0.2564 (Windows 10 0.0.0)/'. The automation code coverage report has been displayed through this. A screen shot of same can be seen at:
+> * _Publish HTML reports_ : HTML directory to archive has been set to point to 'coverage/Chrome 48.0.2564 (Windows 10 0.0.0)/'. The automation code coverage report has been displayed through this. A screen shot of same can be seen at:
 [Automation code coverage report](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/Automation_code_coverage_report.png)	
