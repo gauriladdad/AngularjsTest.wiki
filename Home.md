@@ -63,8 +63,13 @@ The following configuration has been done in Jenkins -
 7. As part of **Jenkins pipeline**, two post build actions have been added 
 
 >* _Publish Junit test result report_ : Test report XMLs has been set to point to 'test/reports/*.xml'. Through this the code coverage report has been linked with application. The screen shots of same can be seen at: 
+
 [Junit test result report page 1](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/test_result_page_1.png)
+
 [Junit test result report page 2](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/test_result_page_2.png)
 
 > * _Publish HTML reports_ : HTML directory to archive has been set to point to 'coverage/Chrome 48.0.2564 (Windows 10 0.0.0)/'. The automation code coverage report has been displayed through this. A screen shot of same can be seen at:
 [Automation code coverage report](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/Automation_code_coverage_report.png)	
+
+
+[Here is a brief snapshot of Jenkins home page for the project.](https://github.com/gauriladdad/AngularjsTest/blob/master/screenshots/snapshot%20of%20jenkins.png)
