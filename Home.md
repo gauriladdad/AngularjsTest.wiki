@@ -12,7 +12,7 @@ The tests are written using **Jasmine**. **Karma** has been used for the purpose
 whenever the JavaScript files or unit test specs change. (similarly configured with grunt)
 
 * **karma-jenkins-reporter** - This npm plugin is a reporter for the JUnit XML format readable for Jenkins.
-The result of same can be located under - test\reports\test-client-report-<followed by current timestamp>
+The result of same can be located under - test\reports\test-client-report-_<followed by current timestamp>_
 
 ***
 
@@ -27,7 +27,7 @@ For end to end testing of the application, it being Angular, I have used **Protr
 > 2. `webdriver-manager start`
 > 3. `protractor test/protractor-conf.js`
 
-The test run time and results can be located under - test\reports\guitest-xmloutput-<followed by current timestamp>
+The test run time and results can be located under - test\reports\guitest-xmloutput-_<followed by current timestamp>_
 
 * **grunt-protractor-coverage** - This plugin is used to generate the coverage of code by Protractor.
 
