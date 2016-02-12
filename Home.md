@@ -23,9 +23,9 @@ For end to end testing of the application, it being Angular, I have used **Protr
 * I have installed selenium and protractor globally. (Selenium standalone webdriver - This is what will automate the browser to run your tests.)
 
 * To only run protractor tests independantly, run following commands separately in 3 command prompts
-`npm start`
-`webdriver-manager start`
-`protractor test/protractor-conf.js`
+1. `npm start`
+2. `webdriver-manager start`
+3. `protractor test/protractor-conf.js`
 The test run time and results can be located under - test\reports\guitest-xmloutput-<followed by current timestamp>
 
 * **grunt-protractor-coverage** - This plugin is used to generate the coverage of code by Protractor.
