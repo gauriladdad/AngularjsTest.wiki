@@ -53,7 +53,7 @@ The following configuration has been done in Jenkins -
 > * please select Git and specify your github credentials.
 > * '_Branches to build_' field to deafult '_*/master_'
 
-4. Under '_Build Triggers_' - select checkbox 'Build when a change is pushed to GitHub__'
+4. Under '_Build Triggers_' - select checkbox '_Build when a change is pushed to GitHub_'
 5. Under '_Build Environment_' - '_Provide Node & npm bin/ folder to PATH_' - select local node js setup.
 6. Since I am running Jenkins server on windows - under 'Build' create 2 windows batch prompt command
 
