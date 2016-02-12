@@ -1,12 +1,10 @@
 Welcome to the AngularjsTest wiki!
 
-After exploring AngularJS a while back, this is my first attempt at automation, configuration for generation of code coverage report and integration with Jenkins CI. 
+After exploring AngularJS a while back, this is my first attempt at automation, configuration for generation of code coverage report and integration with Jenkins CI. I have used [ToDo MVC application](https://github.com/tastejs/todomvc/tree/gh-pages/examples/angularjs-perf) in AngularJS flavour.
 
 ## Unit tests 
 
-I have used **Karma** for the purpose of running unit tests. Karma is a JavaScript test runner that works by launching 
-different browsers and running tests against each of them. I have configured it to run the tests on Chrome browser. I 
-also tried running tests against the popular PhantomJS browser for testing and it works well.
+The tests are written using **Jasmine**. **Karma** has been used for the purpose of running unit tests. Karma is a JavaScript test runner that works by launching different browsers and running tests against each of them. I have configured it to run the tests on Chrome browser. I also tried running tests against the popular PhantomJS browser for testing and it works well.
 
 * To _only run unit tests_ please type in command prompt - `karma start test/karma-conf.js --single-run`
 
