@@ -10,7 +10,7 @@ The tests are written using **Jasmine**. **Karma** has been used for the purpose
 
 * **karma-jenkins-reporter** - In order to display the test result in Jenkins I have used this plugin. I have configured the test run such that upon each successful execution, an XML is generated under - **test\reports\test-client-report-_followed by current timestamp_**
 
-*  _autowatch_ in karma-conf needs to be true for tests to execute with above command. It will execute the unit tests again whenever the JavaScript files or unit test specs change. (Similar configuration has been done with Grunt. More details are added under Grunt section below.)
+*  I have enabled _autowatch_ feature of Karma. It executes the unit tests again whenever the JavaScript files or unit test specs changed. This is particularly useful in development as we don't have run the tests after every change in code/tests. (Similar configuration has been done with Grunt. More details are added under Grunt section below.)
 
 Please refer to file [Karma-conf.js](https://github.com/gauriladdad/AngularjsTest/blob/master/test/karma-conf.js) for more configuration details. 
 
@@ -19,9 +19,9 @@ Please refer to file [Karma-conf.js](https://github.com/gauriladdad/AngularjsTes
 
 ## Automation tests
 
-For end to end testing of the application, I have used **Protractor**. Protractor is an end-to-end test framework for AngularJS applications. It allows you to run tests against your application running in a real browser, interacting with it as a user would. It is bundled with a web-driver manager, which starts a selenium server and outputs a bunch of info logs.
+For end to end testing of the application, I have used **Protractor**. Protractor is an end-to-end test framework for AngularJS applications. It allows the tests to be run in real browser, interacting with it as a user would. It is bundled with a web-driver manager, which starts a selenium server and outputs a bunch of info logs.
 
-* To only run protractor tests independantly, run following commands separately in 3 command prompts
+* To only run protractor tests independently, run following commands separately in 3 command prompts
 > 1. `npm start`
 > 2. `webdriver-manager start`
 > 3. `protractor test/protractor-conf.js`
@@ -30,10 +30,11 @@ For end to end testing of the application, I have used **Protractor**. Protracto
 
 * **jasmine-reporters** - In order to display the test result in Jenkins I have used this plugin. I have configured the test run such that upon each successful execution, an XML is generated under - **test\reports\guitest-xmloutput-_followed by current timestamp_**
 
-**grunt-protractor-coverage** - This plugin is used to generate the coverage of code by Protractor. I have configured the test results to be generated in HTML format under _coverage_ folder. The same is published under Jenkins as an published HTML report.
+**grunt-protractor-coverage** - This plugin is used to generate the coverage of code by Protractor. I have configured the test results to be generated in HTML format under _coverage_ folder. The same is published under Jenkins as an HTML report.
 
-* I have installed selenium and protractor globally. (Selenium standalone web-driver - This is what will automate the browser to run your tests.)
+Please refer to file [protractor-conf.js](https://github.com/gauriladdad/AngularjsTest/blob/master/test/protractor-conf.js) for more configuration details. 
 
+(Note: I have installed selenium and protractor globally. Selenium standalone web-driver - This is what will automate the browser to run your tests.)
 ***
 
 ## Grunt
