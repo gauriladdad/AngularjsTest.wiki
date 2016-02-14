@@ -33,19 +33,19 @@ For end to end testing of the application, I have used **Protractor**. Protracto
 
 **grunt-protractor-coverage** - This plugin is used to generate the coverage of code by Protractor. I have configured the test results to be generated in HTML format under _coverage_ folder. The same is published under Jenkins as an published HTML report.
 
-* I have installed selenium and protractor globally. (Selenium standalone webdriver - This is what will automate the browser to run your tests.)
+* I have installed selenium and protractor globally. (Selenium standalone web-driver - This is what will automate the browser to run your tests.)
 
 ***
 
 ## Grunt
 
-I have configured Grunt to run all the tests in one single go. Grunt is a task runner that simplifies the automation of repetitive tasks. Simply run `grunt test` in the command prompt runs unit test suite followed by automation test suite. The same has been configured to run via npm (specified in package.json).
+Grunt is a task runner that simplifies the automation of repetitive tasks. I have configured Grunt to run all the tests in a single go. Simply running command `grunt test` will execute unit test suite followed by automation test suite. I have also configured teh same to run via npm (specified in package.json).
 
 ***
 
 ## Jenkins CI 
 
-This project is also configured on Jenkins CI. As it's a github project, it's easy to connect it to Jenkins.
+I have also configured the project on Jenkins CI. As it's a github project, it's easy to connect it to Jenkins.
 The tricky part is connecting and making it work with Node and grunt. Once configured correctly, it works well.
 
 The following configuration has been done in Jenkins - 
