@@ -10,7 +10,7 @@ The tests are written using **Jasmine**. **Karma** has been used for the purpose
 
 * **karma-jenkins-reporter** - In order to display the test result in Jenkins I have used this plugin. I have configured the test run such that upon each successful execution, an XML is generated under - **test\reports\test-client-report-_followed by current timestamp_**
 
-*  _autowatch_ in karma-conf needs to be true for tests to execute with above command. It will execute the unit tests again whenever the JavaScript files or unit test specs change. (similarly configured with grunt)
+*  _autowatch_ in karma-conf needs to be true for tests to execute with above command. It will execute the unit tests again whenever the JavaScript files or unit test specs change. (Similar configuration has been done with Grunt. More details are added under Grunt section below.)
 
 Please refer to file [Karma-conf.js](https://github.com/gauriladdad/AngularjsTest/blob/master/test/karma-conf.js) for more configuration details. 
 
