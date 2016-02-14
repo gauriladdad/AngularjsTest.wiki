@@ -11,18 +11,16 @@ The tests are written using **Jasmine**. **Karma** has been used for the purpose
 *  autowatch in karma-conf needs to be true for tests to execute with above command. It will execute the unit tests again 
 whenever the JavaScript files or unit test specs change. (similarly configured with grunt)
 
-* **karma-jenkins-reporter** - This npm plugin is a reporter for the JUnit XML format readable for Jenkins. In order to display the result of unit tests in Jenkins I have used this plugin. I have configured the test run such that upon each successful execution of the tests, an xml is generated under - **test\reports\test-client-report-_followed by current timestamp_**
+* **karma-jenkins-reporter** - In order to display the test result in Jenkins I have used this plugin. I have configured the test run such that upon each successful execution, an XML is generated under - **test\reports\test-client-report-_followed by current timestamp_**
 
-Please refer to file _Karma-conf.js_ located under _tests_ folder for any tests configuration details. 
+Please refer to file _Karma-conf.js_ located under _test_ folder for any tests configuration details. 
 
 
 ***
 
 ## Automation tests
 
-For end to end testing of the application, it being Angular, I have used **Protractor**. Protractor allows you to run tests against your application running in a real browser, interacting with it as a user would. It is bundled with a webdriver manager, which starts a selenium server and output a bunch of info logs.
-
-* I have installed selenium and protractor globally. (Selenium standalone webdriver - This is what will automate the browser to run your tests.)
+For end to end testing of the application, I have used **Protractor**. Protractor is an end-to-end test framework for AngularJS applications. It allows you to run tests against your application running in a real browser, interacting with it as a user would. It is bundled with a web-driver manager, which starts a selenium server and outputs a bunch of info logs.
 
 * To only run protractor tests independantly, run following commands separately in 3 command prompts
 > 1. `npm start`
@@ -31,7 +29,11 @@ For end to end testing of the application, it being Angular, I have used **Protr
 
 * The test run time and results can be located under - test\reports\guitest-xmloutput-_followed by current timestamp_
 
-* **grunt-protractor-coverage** - This plugin is used to generate the coverage of code by Protractor.
+* **jasmine-reporters** - In order to display the test result in Jenkins I have used this plugin. I have configured the test run such that upon each successful execution, an XML is generated under - **test\reports\guitest-xmloutput-_followed by current timestamp_**
+
+**grunt-protractor-coverage** - This plugin is used to generate the coverage of code by Protractor. I have configured the test results to be generated in HTML format under _coverage_ folder. The same is published under Jenkins as an published HTML report.
+
+* I have installed selenium and protractor globally. (Selenium standalone webdriver - This is what will automate the browser to run your tests.)
 
 ***
 
