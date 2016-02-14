@@ -39,13 +39,13 @@ Please refer to file [protractor-conf.js](https://github.com/gauriladdad/Angular
 
 ## Grunt
 
-Grunt is a task runner that simplifies the automation of repetitive tasks. I have configured Grunt to run all the tests in a single go. Simply running command `grunt test` will execute unit test suite followed by automation test suite. I have also configured teh same to run via npm (specified in package.json).
+Grunt is a task runner that simplifies the automation of repetitive tasks. I have configured Grunt to run all the tests in a single go. Simply running command `grunt test` will execute unit test suite followed by automation test suite. I have also configured the same to run via NPM (specified in package.json).
 
 ***
 
 ## Jenkins CI 
 
-I have also configured the project on Jenkins CI. As it's a github project, it's easy to connect it to Jenkins.
+I have also configured the project on Jenkins CI. As it's a Github project, it's easy to connect it to Jenkins.
 The tricky part is connecting and making it work with Node and grunt. Once configured correctly, it works well.
 
 The following configuration has been done in Jenkins - 
