@@ -34,7 +34,7 @@ For end to end testing of the application, I have used **Protractor**. Protracto
 
 Please refer to file [protractor-conf.js](https://github.com/gauriladdad/AngularjsTest/blob/master/test/protractor-conf.js) for more configuration details. 
 
-(Note: I have installed selenium and protractor globally. Selenium standalone web-driver - This is what will automate the browser to run your tests.)
+(Note: I have installed selenium and protractor globally. Selenium standalone web-driver is what will automate the browser to run the tests.)
 ***
 
 ## Grunt
